@@ -1,0 +1,23 @@
+
+# Build folders
+bin/
+obj/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+
+# Mac files
+.DS_Store
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Secrets and local configuration
+.env
+appsettings.Development.json
